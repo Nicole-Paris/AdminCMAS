@@ -1,7 +1,8 @@
 import { useState } from "react";
 import { LoginForm } from "@/components/LoginForm";
 import { useToast } from "@/hooks/use-toast";
-import cmasLogo from "@/assets/cmas-logo.png";
+import cmasLogo from "@/assets/logo-cmas.png";
+import cmasLetras from "@/assets/logo-letras.png";
 
 const Login = () => {
   const { toast } = useToast();
@@ -44,13 +45,19 @@ const Login = () => {
   return (
     <div className="min-h-screen flex items-center justify-center bg-background p-4">
       <div className="w-full max-w-md">
-        <div className="flex flex-col items-center mb-8">
+        <div className="flex items-center justify-center gap-4 mb-8">
           <img
             src={cmasLogo}
             alt="CMAS Logo"
-            className="w-64 h-auto mb-2 object-contain"
+            className="w-20 h-auto object-contain"
+          />
+          <img
+            src={cmasLetras}
+            alt="CMAS Letras"
+            className="w-48 h-auto object-contain"
           />
         </div>
+
 
         <div className="bg-card rounded-2xl shadow-lg p-8 border border-border">
           <LoginForm
